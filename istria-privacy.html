@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung – Istria Local Connect</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:wght@300;400&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #f7f4ef;
+      --surface:  #ffffff;
+      --border:   #e2ddd6;
+      --teal:     #2a7a6f;
+      --teal-dim: #5aaa9a;
+      --text:     #2c2c2c;
+      --muted:    #8a8278;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      padding: 0 1rem;
+    }
+
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3.5rem 0 2.5rem;
+      border-bottom: 2px solid var(--teal);
+    }
+
+    .wordmark {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 1.25rem;
+      display: block;
+      font-weight: 700;
+    }
+
+    header h1 {
+      font-family: 'Merriweather', serif;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 300;
+      color: var(--text);
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.875rem;
+      letter-spacing: 0.03em;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 0 5rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-family: 'Merriweather', serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: var(--teal);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    h2 .num {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--surface);
+      background: var(--teal);
+      padding: 0.15em 0.5em;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 0.5rem 0;
+    }
+
+    ul li {
+      padding: 0.35rem 0 0.35rem 1.25rem;
+      position: relative;
+      color: var(--text);
+    }
+
+    ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--teal-dim);
+      font-weight: 700;
+    }
+
+    .highlight {
+      background: var(--surface);
+      border-left: 3px solid var(--teal);
+      padding: 1rem 1.25rem;
+      border-radius: 0 4px 4px 0;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 0 3rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="wordmark">Istria Local Connect</span>
+  <h1>Datenschutzerklärung</h1>
+  <p>Stand: Juni 2026</p>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="num">01</span> Verantwortlicher</h2>
+    <p>
+      Daniel Klemm<br>
+      Lärchenweg 14<br>
+      83093 Bad Endorf<br>
+      Deutschland
+    </p>
+    <p>E-Mail: <a href="mailto:daniel.3000@gmx.de">daniel.3000@gmx.de</a></p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> Welche Daten wir erheben</h2>
+    <ul>
+      <li><strong>Registrierungsdaten:</strong> E-Mail-Adresse und Passwort (verschlüsselt gespeichert via Supabase Auth)</li>
+      <li><strong>Anbieterprofile:</strong> Name, Beschreibung, Telefon, E-Mail, Region, Kategorie – nur wenn Sie sich als Anbieter eintragen</li>
+      <li><strong>Pinnwand-Beiträge:</strong> Name, Kontaktangaben, Standort – nur wenn Sie einen Beitrag veröffentlichen</li>
+      <li><strong>Nutzungsdaten:</strong> Profilaufrufe, Kontaktklicks (anonymisiert)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> Zweck der Verarbeitung</h2>
+    <p>Die Daten werden ausschließlich zum Betrieb der Plattform verwendet: Anzeige von Dienstleistern, Vermittlung von Kontaktanfragen und Verwaltung von Pinnwand-Beiträgen.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> Speicherort</h2>
+    <p>Alle Daten werden bei Supabase (EU-Region) gespeichert.</p>
+    <div class="highlight">Es findet keine Weitergabe an Dritte zu Werbezwecken statt.</div>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> Speicherdauer</h2>
+    <ul>
+      <li>Pinnwand-Beiträge werden nach 30 Tagen automatisch gelöscht</li>
+      <li>Anbieterprofile bleiben bis zur Löschung durch den Nutzer oder Administrator gespeichert</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span> Ihre Rechte</h2>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung und Löschung Ihrer Daten.</p>
+    <p>Anfragen bitte per E-Mail an: <a href="mailto:daniel.3000@gmx.de">daniel.3000@gmx.de</a></p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span> Kontakt</h2>
+    <p>Bei Fragen zum Datenschutz:<br>
+    <a href="mailto:daniel.3000@gmx.de">daniel.3000@gmx.de</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Istria Local Connect · Daniel Klemm · Bad Endorf, Deutschland</p>
+</footer>
+
+</body>
+</html>
